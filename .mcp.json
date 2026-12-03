@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shortlist-saas": {
+      "type": "http",
+      "url": "https://shortlistsaas.com/mcp"
+    }
+  }
+}

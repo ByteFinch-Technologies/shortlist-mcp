@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.shortlistsaas/shortlist",
+  "description": "Find SaaS products for a need: search a directory and get an AI-scored shortlist. Free, no key.",
+  "title": "Shortlist SaaS",
+  "version": "1.0.0",
+  "websiteUrl": "https://shortlistsaas.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://shortlistsaas.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shortlistsaas.com/mcp"
+    }
+  ]
+}

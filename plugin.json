@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "shortlist-saas",
+  "displayName": "Shortlist SaaS",
+  "version": "1.0.0",
+  "description": "Describe what you need and get the SaaS products that fit, ranked by an AI fit score. Free, with no account and no API key.",
+  "author": {
+    "name": "Bytefinch Technologies",
+    "email": "hello@shortlistsaas.com",
+    "url": "https://shortlistsaas.com"
+  },
+  "homepage": "https://shortlistsaas.com/mcp-server",
+  "repository": "https://github.com/ByteFinch-Technologies/shortlist-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://shortlistsaas.com/privacy",
+  "termsOfServiceUrl": "https://shortlistsaas.com/terms",
+  "keywords": ["mcp", "saas", "software-discovery", "shortlist", "remote-mcp"]
+}

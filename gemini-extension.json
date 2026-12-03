@@ -1,0 +1,10 @@
+{
+  "name": "shortlist-saas",
+  "version": "1.0.0",
+  "description": "Describe what you need and get the SaaS products that fit, ranked by an AI fit score. Free, with no account and no API key.",
+  "mcpServers": {
+    "shortlist-saas": {
+      "httpUrl": "https://shortlistsaas.com/mcp"
+    }
+  }
+}
