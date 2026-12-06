@@ -6,7 +6,7 @@ Describe what you need and get the SaaS products that fit, ranked by an AI fit s
 - Transport: Streamable HTTP
 - Authentication: none
 - Official MCP Registry name: `com.shortlistsaas/shortlist`
-- Docs: https://shortlistsaas.com/mcp-server
+- Docs: https://shortlistsaas.com/mcp-server?ref=shortlist-mcp
 
 ## What it does
 
@@ -119,7 +119,7 @@ Privacy: the search log keeps the text of each need with email addresses and pho
 
 ## Links
 
-- Docs: https://shortlistsaas.com/mcp-server
+- Docs: https://shortlistsaas.com/mcp-server?ref=shortlist-mcp
 - Privacy: https://shortlistsaas.com/privacy
 - Terms: https://shortlistsaas.com/terms
 - Support: hello@shortlistsaas.com
