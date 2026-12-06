@@ -9,7 +9,7 @@
     "email": "hello@shortlistsaas.com",
     "url": "https://shortlistsaas.com"
   },
-  "homepage": "https://shortlistsaas.com/mcp-server",
+  "homepage": "https://shortlistsaas.com/mcp-server?ref=shortlist-mcp",
   "repository": "https://github.com/ByteFinch-Technologies/shortlist-mcp",
   "license": "MIT",
   "privacyPolicyUrl": "https://shortlistsaas.com/privacy",
